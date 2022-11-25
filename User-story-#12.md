@@ -1,0 +1,1 @@
+## User-story #12:[Als ouder wil ik in een agenda overzicht krijgen, zodat ik weet op welke dag ik een supplement voor een allergie moet geven](https://github.com/fdnd-agency/vini-mini/issues/12)
