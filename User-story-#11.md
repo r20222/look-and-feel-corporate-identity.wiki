@@ -70,4 +70,6 @@ Eerst wist ik niet dat ik deze opdracht in de repository kon maken dus had eerst
 
 ### Testen:
 
-Ik heb steeds na elke verandering getest of het resultaat was wat ik wilde. Ik heb nu een hele handige browser waardoor ik meerdere scherformaten tegelijk kan testen. Dit is heel handig.
+Ik heb steeds na elke verandering getest of het resultaat was wat ik wilde. Ik heb nu een hele handige browser waardoor ik meerdere scherformaten tegelijk kan testen. Nadat ik tevreden was met het uiterlijk ben ik begonnen met het doen van een lighthouse test. Hier was de score eerst best laag omdat ik nog verschillende alt attributen was vergeten toe te voegen en omdat ik een a element in een ul had gezet. Ook is het contrast van de kleuren van Vini Mini niet accessible genoeg. Na het toevoegen van de `alt` attributen en het weghalen van de `<a>` binnen de `<ul>` en het te vervangen met `<button>` is mijn lighthouse score 95%! 👍 
+
+![image](https://user-images.githubusercontent.com/101579892/204262000-3eb895a2-986c-47c1-85a4-d5e34b76383b.png)
