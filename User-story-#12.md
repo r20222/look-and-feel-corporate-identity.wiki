@@ -30,4 +30,9 @@ Ik heb agenda gelinkt aan de index. Dus je kan via de index doorklikken naar age
 
 ### Testen
 
-Ik heb steeds getest voordat ik iets online zette. Alleen moet ik wel op alles nog een accessibility test doen.
+Ik heb steeds getest voordat ik iets online zette. Alleen had ik toen nog niet getest op de accessibility. Na de user-story#11 getest te hebben met lighthouse, en de verschillende punten te hebben verbeterd, heb ik ook op user-story#12 een lighthouse test gedaan:
+![image](https://user-images.githubusercontent.com/101579892/204264272-9cef3781-a520-4592-9f2b-ae7519e3121c.png)
+
+Nu ga ik verder met handmatige tests:
+
+ 
