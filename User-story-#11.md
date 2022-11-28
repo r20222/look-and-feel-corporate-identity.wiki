@@ -64,6 +64,11 @@ Ik kon het welkomstbericht naast het notificatieblok zetten door ze eerst allebe
 Om de andere onderdelen zoals de knoppen ook onder elkaar te krijgen heb ik ook flexbox gebruikt.
 Om de huisstijl toe te passen heb ik gebruik gemaakt van de living-styleguide die we hadden gemaakt, en ik heb ook veel op de website van Vini Mini gekeken.
 
+Ik heb een `a` element uit de `ul` parent gehaald en een `button` toegevoegd. Ik heb geleerd dat je een button kan linken aan een andere pagina met de volgende code:
+```HTML
+<button onclick="window.location.href='agenda.html';">
+```
+
 ### Integreren:
 
 Eerst wist ik niet dat ik deze opdracht in de repository kon maken dus had eerst gewerkt in de repository r20222/ViniMini#11. Later heb ik al die code upgeload naar deze repository en ook via pages online gezet. 
