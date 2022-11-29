@@ -69,6 +69,26 @@ Ik heb een `a` element uit de `ul` parent gehaald en een `button` toegevoegd. Ik
 <button onclick="window.location.href='agenda.html';">
 ```
 
+Wat ik nog wilde maken was dat de knoppen/buttons mooi van kleur veranderd bij een hover. Ik heb dit uiteindelijk gemaakt door transition-duration te gebruiken en daar een waarde aan te geven in ms omdat dat beter samenwerkt dan s straks met javascript ook. bekijk de code hieronder:
+
+```css
+button{
+    border: 1px solid #72afa6;
+    background-color: white;
+    display:flex;
+    justify-content:center;
+    font-weight: 700;
+    border-radius: 27.5px;
+    color:var(--lichtblauw);
+    letter-spacing: 2px;
+    font-size: 12px;
+    line-height: 22px;
+    padding: 15px 30px;
+    margin:auto;
+    transition-duration: 300ms;
+}
+```
+
 ### Integreren:
 
 Eerst wist ik niet dat ik deze opdracht in de repository kon maken dus had eerst gewerkt in de repository r20222/ViniMini#11. Later heb ik al die code upgeload naar deze repository en ook via pages online gezet. 
