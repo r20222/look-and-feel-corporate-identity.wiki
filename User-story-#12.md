@@ -24,6 +24,16 @@ td{
 }
 ```
 
+Ik heb bij het bouwen van de kalender voor het eerst in mijn leven viewport width gebruikt. Hierdoor is mijn kalender heel mooi responsive geworden. Bekijk de code hieronder:
+
+```CSS
+th{
+        font-size: 36px;
+        color:var(--donkerblauw);
+        min-width: 12vw;  
+    }
+```
+
 ### Integreren
 
 Ik heb agenda gelinkt aan de index. Dus je kan via de index doorklikken naar agenda. Alleen lukt het mij nog niet om de link terug te linken.
