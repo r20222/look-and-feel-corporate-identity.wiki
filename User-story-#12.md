@@ -36,7 +36,7 @@ th{
 
 ### Integreren
 
-Ik heb agenda gelinkt aan de index. Dus je kan via de index doorklikken naar agenda. Alleen lukt het mij nog niet om de link terug te linken.
+Ik heb agenda gelinkt aan de index. Dus je kan via de index doorklikken naar agenda. Als je op het Vini Mini logo drukt ga je weer terug naar de index.
 
 ### Testen
 
@@ -44,5 +44,7 @@ Ik heb steeds getest voordat ik iets online zette. Alleen had ik toen nog niet g
 ![image](https://user-images.githubusercontent.com/101579892/204264272-9cef3781-a520-4592-9f2b-ae7519e3121c.png)
 
 Nu ga ik verder met handmatige tests:
+
+Met het tabben kan ik niet de individuele dagen in de kalender tabben. Dit zou wel moeten kunnen. Dit ga ik maken zodra je de dagen ook echt kan aandrukken. En onderin de website zijn de linkjes nog niet tabbaar omdat ik die nog niet gelinkt heb.
 
  
